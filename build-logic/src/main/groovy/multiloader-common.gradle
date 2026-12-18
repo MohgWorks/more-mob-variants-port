@@ -4,7 +4,7 @@ plugins {
 }
 
 base {
-    archivesName = "${mod_id}-${project.name}-${minecraft_version}"
+    archivesName = mod_id
 }
 
 java {
@@ -14,6 +14,8 @@ java {
 }
 
 tasks.withType(Jar).configureEach {
+    // e.g. moremobvariants-2.0.0+26.4-fabric.jar
+    archiveVersion = "${version}+${release_mc_version}-${project.name}"
     from(rootProject.file('LICENSE')) {
         rename { "${it}_${mod_name}" }
     }
