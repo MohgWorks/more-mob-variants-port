@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 (Minecraft 26.4, 26.4.1)
+
+### Added
+- Frostbite variants for Deep Freeze: frozen versions of the eight zombie looks, plus three new cold-weather ones (Trapper, Mountaineer and Ice Fisher).
+- A zombie keeps its look when it freezes into a Frostbite, and a Frostbite keeps it when it thaws back into a zombie.
+
 ## 2.0.0 (Minecraft 26.4, 26.4.1)
 
 First release of the 26.4 port of nyuppo's More Mob Variants.
