@@ -11,6 +11,7 @@
 	],
 	"client": [
 		"client.EyesLayerMixin",
+		"client.FrostbiteRendererMixin",
 		"client.LivingEntityRendererMixin",
 		"client.LivingEntityRenderStateMixin",
 		"client.SheepRendererMixin",

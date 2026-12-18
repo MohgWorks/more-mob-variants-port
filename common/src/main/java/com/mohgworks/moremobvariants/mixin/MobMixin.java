@@ -7,7 +7,9 @@ import com.mohgworks.moremobvariants.MoreMobVariants;
 import com.mohgworks.moremobvariants.VariantHolder;
 import com.mohgworks.moremobvariants.platform.Services;
 import net.minecraft.world.DifficultyInstance;
+import net.minecraft.world.entity.ConversionParams;
 import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.SpawnGroupData;
 import net.minecraft.world.level.ServerLevelAccessor;
@@ -35,6 +37,16 @@ public abstract class MobMixin implements VariantHolder {
 		List<MobVariants.Variant> table = MobVariants.TABLES.get(self.getType());
 		if (table != null && moremobvariants$getVariant().isEmpty()) {
 			moremobvariants$setVariant(MoreMobVariants.pick(table, level.getBiome(self.blockPosition()), level.getRandom()));
+		}
+	}
+
+	/** Zombie -> Frostbite (and back) keeps the variant when the new mob has the same one; otherwise it falls back to vanilla. */
+	@Inject(method = "convertTo(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ConversionParams;Lnet/minecraft/world/entity/EntitySpawnReason;Lnet/minecraft/world/entity/ConversionParams$AfterConversion;)Lnet/minecraft/world/entity/Mob;", at = @At("RETURN"))
+	private <T extends Mob> void moremobvariants$keepVariant(EntityType<T> type, ConversionParams params, EntitySpawnReason reason, ConversionParams.AfterConversion<T> after, CallbackInfoReturnable<T> cir) {
+		T converted = cir.getReturnValue();
+		String variant = moremobvariants$getVariant();
+		if (converted instanceof VariantHolder holder && !variant.isEmpty()) {
+			holder.moremobvariants$setVariant(MobVariants.has(type, variant) ? variant : MobVariants.DEFAULT);
 		}
 	}
 }
