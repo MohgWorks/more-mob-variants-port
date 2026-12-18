@@ -2,7 +2,7 @@
 
 New vanilla-style looks for pigs, cows, chickens, cats, wolves, sheep, zombies, skeletons and spiders, for Minecraft 26.4 on **Fabric** and **NeoForge**.
 
-This is a port by **MohgWorks** of nyuppo's [More Mob Variants](https://modrinth.com/mod/more-mob-variants), which stopped updating before 26.x. All mob textures and the original design are nyuppo's work, released under CC0 ([original source](https://github.com/nyuppo/MobVariants), see `ORIGINAL_LICENSE_CC0.txt`). This port is not affiliated with or endorsed by nyuppo.
+This is a port by **MohgWorks** of nyuppo's [More Mob Variants](https://modrinth.com/mod/more-mob-variants), which stopped updating before 26.x. All mob textures and the original design are nyuppo's work, released under CC0 ([original source](https://github.com/nyuppo/MobVariants), see `LICENSE`). This port is not affiliated with or endorsed by nyuppo.
 
 ## What's in it
 
