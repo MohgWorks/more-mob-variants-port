@@ -115,6 +115,12 @@ for mob in ("zombie", "skeleton", "spider", "sheep"):
             rel = os.path.relpath(os.path.join(root, f), SRC)
             save(Image.open(os.path.join(root, f)).convert("RGBA"), TEX + rel)
 
+# extra weight for the vanilla look: a second entry that reuses the vanilla temperate textures
+for mob, w in (("pig", 1), ("cow", 2), ("chicken", 2)):
+    write_json(DATA + f"{mob}_variant/classic.json", {
+        "asset_id": f"minecraft:entity/{mob}/{mob}_temperate", "baby_asset_id": f"minecraft:entity/{mob}/{mob}_temperate_baby",
+        "spawn_conditions": conds(w)})
+
 # vanilla-texture sanity check: every imported adult texture must match its 26.4 vanilla size
 CHECK = {"pig": "pig/pig_temperate.png", "cow": "cow/cow_temperate.png", "chicken": "chicken/chicken_temperate.png",
          "cat": "cat/cat_tabby.png", "wolf": "wolf/wolf.png", "zombie": "zombie/zombie.png",
