@@ -5,7 +5,7 @@ name: Publish
 #
 # Needs, in Settings > Secrets and variables > Actions:
 #   Secrets:   MODRINTH_TOKEN, CURSEFORGE_TOKEN
-#   Variables: MODRINTH_ID (project ID or slug), CURSEFORGE_ID (numeric project ID)
+#   Variables (optional, default to this mod's projects): MODRINTH_ID, CURSEFORGE_ID
 
 on:
   release:
@@ -36,9 +36,9 @@ jobs:
       - name: Publish Fabric
         uses: Kir-Antipov/mc-publish@v3.3
         with:
-          modrinth-id: ${{ vars.MODRINTH_ID }}
+          modrinth-id: ${{ vars.MODRINTH_ID || 'kQX2Qe8r' }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          curseforge-id: ${{ vars.CURSEFORGE_ID }}
+          curseforge-id: ${{ vars.CURSEFORGE_ID || '1883670' }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: fabric/build/libs/!(*-sources|*-javadoc).jar
@@ -57,9 +57,9 @@ jobs:
       - name: Publish NeoForge
         uses: Kir-Antipov/mc-publish@v3.3
         with:
-          modrinth-id: ${{ vars.MODRINTH_ID }}
+          modrinth-id: ${{ vars.MODRINTH_ID || 'kQX2Qe8r' }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          curseforge-id: ${{ vars.CURSEFORGE_ID }}
+          curseforge-id: ${{ vars.CURSEFORGE_ID || '1883670' }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: neoforge/build/libs/!(*-sources|*-javadoc).jar
