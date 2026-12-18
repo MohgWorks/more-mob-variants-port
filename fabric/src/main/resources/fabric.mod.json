@@ -11,7 +11,7 @@
         "nyuppo (original mod and textures)"
     ],
     "contact": {
-        "sources": "https://github.com/Mohg1526/more-mob-variants-port"
+        "sources": "https://github.com/MohgWorks/more-mob-variants-port"
     },
     "license": "${license}",
     "icon": "${mod_id}.png",
