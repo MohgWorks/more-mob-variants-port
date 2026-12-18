@@ -1,0 +1,12 @@
+{
+  "asset_id": "moremobvariants:entity/cow/dairy",
+  "baby_asset_id": "minecraft:entity/cow/cow_temperate_baby",
+  "spawn_conditions": [
+    {
+      "priority": 0
+    },
+    {
+      "priority": 0
+    }
+  ]
+}

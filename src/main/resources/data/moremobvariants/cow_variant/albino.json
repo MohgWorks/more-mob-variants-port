@@ -1,0 +1,13 @@
+{
+  "asset_id": "moremobvariants:entity/cow/albino",
+  "baby_asset_id": "minecraft:entity/cow/cow_temperate_baby",
+  "spawn_conditions": [
+    {
+      "priority": 0,
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": "#minecraft:is_taiga"
+      }
+    }
+  ]
+}

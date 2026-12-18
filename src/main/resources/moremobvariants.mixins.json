@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.mohgworks.moremobvariants.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"SheepMixin",
+		"WolfMixin",
+		"WolfAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

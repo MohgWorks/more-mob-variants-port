@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "com.mohgworks.moremobvariants.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"LivingEntityRendererMixin",
+		"ZombieRendererMixin",
+		"SkeletonRendererMixin",
+		"SpiderRendererMixin",
+		"SheepRendererMixin",
+		"SheepWoolLayerMixin",
+		"EyesLayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

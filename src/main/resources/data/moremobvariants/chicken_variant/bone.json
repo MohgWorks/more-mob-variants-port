@@ -1,0 +1,13 @@
+{
+  "asset_id": "moremobvariants:entity/chicken/bone",
+  "baby_asset_id": "minecraft:entity/chicken/chicken_temperate_baby",
+  "spawn_conditions": [
+    {
+      "priority": 2,
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": "#minecraft:is_nether"
+      }
+    }
+  ]
+}

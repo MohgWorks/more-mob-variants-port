@@ -1,0 +1,13 @@
+{
+  "assets": {
+    "wild": "moremobvariants:entity/wolf/white_terrier_wild",
+    "tame": "moremobvariants:entity/wolf/white_terrier_tame",
+    "angry": "moremobvariants:entity/wolf/white_terrier_angry"
+  },
+  "baby_assets": {
+    "wild": "minecraft:entity/wolf/wolf_baby",
+    "tame": "minecraft:entity/wolf/wolf_tame_baby",
+    "angry": "minecraft:entity/wolf/wolf_angry_baby"
+  },
+  "spawn_conditions": []
+}

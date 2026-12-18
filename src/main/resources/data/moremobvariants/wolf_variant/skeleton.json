@@ -1,0 +1,21 @@
+{
+  "assets": {
+    "wild": "moremobvariants:entity/wolf/skeleton_wild",
+    "tame": "moremobvariants:entity/wolf/skeleton_tame",
+    "angry": "moremobvariants:entity/wolf/skeleton_angry"
+  },
+  "baby_assets": {
+    "wild": "minecraft:entity/wolf/wolf_baby",
+    "tame": "minecraft:entity/wolf/wolf_tame_baby",
+    "angry": "minecraft:entity/wolf/wolf_angry_baby"
+  },
+  "spawn_conditions": [
+    {
+      "priority": 2,
+      "condition": {
+        "type": "minecraft:biome",
+        "biomes": "#minecraft:is_nether"
+      }
+    }
+  ]
+}

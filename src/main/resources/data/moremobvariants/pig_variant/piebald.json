@@ -1,0 +1,9 @@
+{
+  "asset_id": "moremobvariants:entity/pig/piebald",
+  "baby_asset_id": "minecraft:entity/pig/pig_temperate_baby",
+  "spawn_conditions": [
+    {
+      "priority": 0
+    }
+  ]
+}
