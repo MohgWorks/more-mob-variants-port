@@ -9,8 +9,8 @@ from PIL import Image
 SRC = sys.argv[1] + "/src/main/resources/assets/moremobvariants/textures/entity/"
 VAN = sys.argv[2].rstrip("/") + "/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TEX = ROOT + "/src/main/resources/assets/moremobvariants/textures/entity/"
-DATA = ROOT + "/src/main/resources/data/moremobvariants/"
+TEX = ROOT + "/common/src/main/resources/assets/moremobvariants/textures/entity/"
+DATA = ROOT + "/common/src/main/resources/data/moremobvariants/"
 NS = "moremobvariants"
 
 

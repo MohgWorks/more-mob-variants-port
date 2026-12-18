@@ -1,0 +1,28 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.mohgworks.moremobvariants.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"MobMixin",
+		"SheepMixin",
+		"WolfAccessor",
+		"WolfMixin"
+	],
+	"client": [
+		"client.EyesLayerMixin",
+		"client.LivingEntityRendererMixin",
+		"client.LivingEntityRenderStateMixin",
+		"client.SheepRendererMixin",
+		"client.SheepWoolLayerMixin",
+		"client.SkeletonRendererMixin",
+		"client.SpiderRendererMixin",
+		"client.ZombieRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
