@@ -1,4 +1,4 @@
-# More Mob Variants (26.4 port)
+# More Mob Variants Reborn (26.4 port)
 
 New vanilla-style looks for pigs, cows, chickens, cats, wolves, sheep, zombies, skeletons and spiders, for Minecraft 26.4 on **Fabric** and **NeoForge**.
 

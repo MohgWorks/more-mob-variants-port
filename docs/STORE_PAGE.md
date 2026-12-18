@@ -1,6 +1,6 @@
 # Store page text (same on Modrinth and CurseForge)
 
-**Title:** More Mob Variants Continued
+**Title:** More Mob Variants Reborn
 
 **Summary:** nyuppo's More Mob Variants, ported to 26.4: new looks for pigs, cows, chickens, cats, wolves, sheep and more.
 
@@ -16,7 +16,7 @@
 
 ## Description
 
-Your farm shouldn't look like every other farm. **More Mob Variants Continued** brings nyuppo's much-loved [More Mob Variants](https://modrinth.com/mod/more-mob-variants) to Minecraft 26.4, on Fabric and NeoForge.
+Your farm shouldn't look like every other farm. **More Mob Variants Reborn** brings nyuppo's much-loved [More Mob Variants](https://modrinth.com/mod/more-mob-variants) to Minecraft 26.4, on Fabric and NeoForge.
 
 *(gallery screenshot here)*
 
